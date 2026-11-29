@@ -50,14 +50,39 @@ def gerar_novo_id(lista_dados):
 def cadastrar_tarefa(lista_dados):
     """Coleta dados da tarefa, cria o dicionário e adiciona à lista."""
     print("\n--- NOVA TAREFA ---")
-    # TODO (Integrante 2): Stefano
-    # 1. Pedir titulo (str), prioridade (int de 1 a 5), prazo (str) e status (str)
-    # 2. Validar a prioridade com try/except ValueError (e garantir que seja entre 1 e 5)
-    # 3. Chamar novo_id = gerar_novo_id(lista_dados)
-    # 4. Criar dicionário: {"id": novo_id, "titulo": ..., "prioridade": ..., "prazo": ..., "status": ...}
-    # 5. Dar lista_dados.append(nova_tarefa), printar sucesso e retornar True
-    print("[EM CONSTRUÇÃO] Função cadastrar_tarefa")
-    return False
+
+    titulo = input("Título da tarefa: ").strip()
+    if not titulo:
+        print("[ERRO] O título não pode ficar vazio.")
+        return False
+
+    try:
+        prioridade = int(input("Prioridade (1 a 5): "))
+        if prioridade < 1 or prioridade > 5:
+            print("[ERRO] A prioridade deve estar entre 1 e 5.")
+            return False
+    except ValueError:
+        print("[ERRO] Digite um número inteiro válido para a prioridade.")
+        return False
+
+    prazo = input("Prazo (ex: 30/11/2026): ").strip()
+    status = input("Status (ex: pendente, em andamento, concluída): ").strip()
+    if not status:
+        status = "pendente"  # valor padrão
+
+    novo_id = gerar_novo_id(lista_dados)
+
+    nova_tarefa = {
+        "id": novo_id,
+        "titulo": titulo,
+        "prioridade": prioridade,
+        "prazo": prazo,
+        "status": status,
+    }
+
+    lista_dados.append(nova_tarefa)
+    print(f"[SUCESSO] Tarefa #{novo_id} '{titulo}' cadastrada!")
+    return True
 
 
 # ==========================================
