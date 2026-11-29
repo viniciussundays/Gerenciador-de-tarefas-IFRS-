@@ -1,0 +1,37 @@
+[
+    {
+        "id": 1,
+        "titulo": "Definir divisão de funções do trabalho de Prog 1",
+        "prioridade": 5,
+        "prazo": "27/11/2026",
+        "status": "Concluída"
+    },
+    {
+        "id": 2,
+        "titulo": "Implementar persistência em JSON com tratamento de erros",
+        "prioridade": 5,
+        "prazo": "29/11/2026",
+        "status": "Em andamento"
+    },
+    {
+        "id": 3,
+        "titulo": "Criar função de busca e filtros no terminal",
+        "prioridade": 4,
+        "prazo": "30/11/2026",
+        "status": "Pendente"
+    },
+    {
+        "id": 4,
+        "titulo": "Testar validação de entradas numéricas (ValueError)",
+        "prioridade": 4,
+        "prazo": "01/12/2026",
+        "status": "Pendente"
+    },
+    {
+        "id": 5,
+        "titulo": "Revisar código em grupo para apresentação em sala",
+        "prioridade": 3,
+        "prazo": "02/12/2026",
+        "status": "Pendente"
+    }
+]
